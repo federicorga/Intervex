@@ -1,0 +1,65 @@
+﻿@using InterLogis.Domain.Interfaces
+@typeparam T where T : ISearcheable
+
+<MudAutocomplete T="T"
+                 Label="@Label"
+                 SearchFunc="SearchOrderTypes"
+                 ToStringFunc="x => x?.GetDescriptionForSearch() ?? string.Empty"
+                 Clearable="true"
+                 Value="SelectedItem"
+                 Variant="Variant.Outlined"
+                 ValueChanged="OnItemChanged" />
+
+@code {
+
+    [Parameter]
+    public string Label { get; set; }
+
+    [Parameter]
+    public EventCallback<long?> ValueChanged { get; set; }
+
+    [Parameter]
+    public long? Value { get; set; }
+
+    [Parameter]
+    public List<T> Items { get; set; }
+
+
+    private Task<IEnumerable<T>> SearchOrderTypes(string value, CancellationToken token)
+    {
+
+
+        if (string.IsNullOrWhiteSpace(value))
+            return Task.FromResult(Items.AsEnumerable());
+
+        var result = Items
+            .Where(x => x.GetDescriptionForSearch().Contains(value, StringComparison.InvariantCultureIgnoreCase))
+            .AsEnumerable();
+
+        return Task.FromResult(result);
+    }
+
+    private void OnOrderTypeChanged(T? newValue)
+    {
+        Value = newValue == null ? null : newValue!.GetId();
+        ValueChanged.InvokeAsync();
+    }
+
+    private async void OnItemChanged(T? newItem)
+    {
+        var newValue = newItem?.GetId();
+
+        if (newValue != Value)
+        {
+            Value = newValue;
+            await ValueChanged.InvokeAsync(Value);
+        }
+    }
+
+    private T? SelectedItem
+    {
+        get => Items.FirstOrDefault(x => x.GetId() == Value);
+        set => OnItemChanged(value);
+    }
+
+}

@@ -1,0 +1,108 @@
+is_global = true
+build_property.MudDebugAnalyzer = 
+build_property.MudAllowedAttributePattern = 
+build_property.MudAllowedAttributeList = 
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = InterLogis
+build_property.RootNamespace = InterLogis
+build_property.ProjectDir = C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\InterLogisWeb\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\InterLogisWeb
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Layout/ScriptInject.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcU2NyaXB0SW5qZWN0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Libs/DataTable/DataField.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMaWJzXERhdGFUYWJsZVxEYXRhRmllbGQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Libs/DataTable/IntervexControlTable.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMaWJzXERhdGFUYWJsZVxJbnRlcnZleENvbnRyb2xUYWJsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Libs/DataTable/IntervexDataTable.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMaWJzXERhdGFUYWJsZVxJbnRlcnZleERhdGFUYWJsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Libs/DataTable/IntervexGenericTable.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMaWJzXERhdGFUYWJsZVxJbnRlcnZleEdlbmVyaWNUYWJsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Libs/DataTable/IntervexSwitchTable.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMaWJzXERhdGFUYWJsZVxJbnRlcnZleFN3aXRjaFRhYmxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Libs/IntervexAutocomplete.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMaWJzXEludGVydmV4QXV0b2NvbXBsZXRlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Pages/Counter.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDb3VudGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Pages/Error.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Pages/Orders/OrderList.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xPcmRlcnNcT3JkZXJMaXN0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Pages/Products/ProductList.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQcm9kdWN0c1xQcm9kdWN0TGlzdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Pages/Products/ProductView.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xQcm9kdWN0c1xQcm9kdWN0Vmlldy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Pages/Weather.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xXZWF0aGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/fgarea/Desktop/develop/Proyecto INTERVEX/interlogis/InterLogis/InterLogisWeb/Components/Pages/Orders/OrderView.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xPcmRlcnNcT3JkZXJWaWV3LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-vmsrh3pxkt

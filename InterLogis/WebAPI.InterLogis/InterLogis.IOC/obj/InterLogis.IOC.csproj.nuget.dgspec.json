@@ -1,0 +1,575 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.IOC\\InterLogis.IOC.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\BaseService\\BaseService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\BaseService\\BaseService.csproj",
+        "projectName": "BaseService",
+        "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\BaseService\\BaseService.csproj",
+        "packagesPath": "C:\\Users\\Altair\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\BaseService\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "c:\\program files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Altair\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "c:\\program files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "c:\\program files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj",
+        "projectName": "InterLogis.Domain",
+        "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj",
+        "packagesPath": "C:\\Users\\Altair\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "c:\\program files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Altair\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "c:\\program files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.105.0, )"
+            },
+            "FastMember": {
+              "target": "Package",
+              "version": "[1.5.0, )"
+            },
+            "Microsoft.Extensions.Localization.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "c:\\program files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.IOC\\InterLogis.IOC.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.IOC\\InterLogis.IOC.csproj",
+        "projectName": "InterLogis.IOC",
+        "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.IOC\\InterLogis.IOC.csproj",
+        "packagesPath": "C:\\Users\\Altair\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.IOC\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "c:\\program files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Altair\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "c:\\program files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj"
+              },
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderRepository\\InterLogis.OrderRepository.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderRepository\\InterLogis.OrderRepository.csproj"
+              },
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderService\\InterLogis.OrderService.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderService\\InterLogis.OrderService.csproj"
+              },
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductService\\InterLogis.ProductService.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductService\\InterLogis.ProductService.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "c:\\program files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderRepository\\InterLogis.OrderRepository.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderRepository\\InterLogis.OrderRepository.csproj",
+        "projectName": "InterLogis.OrderRepository",
+        "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderRepository\\InterLogis.OrderRepository.csproj",
+        "packagesPath": "C:\\Users\\Altair\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderRepository\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "c:\\program files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Altair\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "c:\\program files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\BaseService\\BaseService.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\BaseService\\BaseService.csproj"
+              },
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj"
+              },
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductRepository\\InterLogis.ProductRepository.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductRepository\\InterLogis.ProductRepository.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.5, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "c:\\program files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderService\\InterLogis.OrderService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderService\\InterLogis.OrderService.csproj",
+        "projectName": "InterLogis.OrderService",
+        "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderService\\InterLogis.OrderService.csproj",
+        "packagesPath": "C:\\Users\\Altair\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.OrderService\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "c:\\program files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Altair\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "c:\\program files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "c:\\program files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductRepository\\InterLogis.ProductRepository.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductRepository\\InterLogis.ProductRepository.csproj",
+        "projectName": "InterLogis.ProductRepository",
+        "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductRepository\\InterLogis.ProductRepository.csproj",
+        "packagesPath": "C:\\Users\\Altair\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductRepository\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "c:\\program files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Altair\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "c:\\program files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\BaseService\\BaseService.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\BaseService\\BaseService.csproj"
+              },
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.5, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "c:\\program files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductService\\InterLogis.ProductService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductService\\InterLogis.ProductService.csproj",
+        "projectName": "InterLogis.ProductService",
+        "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductService\\InterLogis.ProductService.csproj",
+        "packagesPath": "C:\\Users\\Altair\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.ProductService\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "c:\\program files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Altair\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "c:\\program files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj": {
+                "projectPath": "C:\\Users\\Altair\\Desktop\\PROGRAMACION\\Proyectos\\interlogis\\InterLogis\\WebAPI.InterLogis\\InterLogis.Domain\\InterLogis.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "c:\\program files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

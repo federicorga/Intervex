@@ -1,0 +1,222 @@
+﻿@using InterLogis.Contants.Tables
+@using InterLogis.Domain.Services.RestAPI
+@using InterLogis.Interfaces.Helpers
+@using InterLogis.Interfaces.Offices
+@using InterLogis.Models.Components.Libs
+@using Microsoft.Extensions.Localization
+@using OMS.Web.Helpers
+@inject IHttpClientResultDTO HttpClient;
+@inject IExcelTool ExcelCreate;
+@inject Microsoft.JSInterop.IJSRuntime Js
+@inject IStringLocalizer<InterLogis.Domain.Resources.ExcelHelper> localizer
+@typeparam T
+@typeparam TFilter where TFilter : PagedFiltersDTO
+
+<CascadingValue Value="this">
+    <MudTable Dense="@Switches.Dense"
+              Hover="@Switches.Hover"
+              Bordered="@Switches.Bordered"
+              Striped="@Switches.Striped"
+              ServerData="LoadData"
+              @ref="table"
+              T="T">
+
+              <ToolBarContent>
+                    <MudSpacer />
+                    <div class="d-flex">
+                        @if (_ProcessingExportExcel)
+                        {
+                            <MudButton Disabled="@_ProcessingExportExcel" Variant="Variant.Filled" Color="Color.Success">
+                                <MudProgressCircular Class="ms-n1" Size="Size.Small" Indeterminate="true" Color="Color.Success" />
+                                <MudText Class="ms-2">@Loc["Exportando Excel..."]</MudText>
+                            </MudButton>
+                        }
+                        else
+                        {
+                            <MudButton Variant="Variant.Filled" StartIcon="@Icons.Material.Filled.Download" Color="Color.Success" OnClick="CreateExcel">@Loc["Exportar Excel"]</MudButton>
+                        }
+
+                    </div>
+              </ToolBarContent>
+
+        <HeaderContent>
+            @foreach (var header in Headers)
+            {
+                <MudTh>@Loc[header]</MudTh>
+            }
+            @if (OnView.HasDelegate || OnDelete.HasDelegate)
+            {
+                <MudTh>@Loc["Acciones"]</MudTh>
+            }
+        </HeaderContent>
+
+        <RowTemplate>
+            @foreach (var fragment in RowCells)
+            {
+                <MudTd DataLabel="@Loc[fragment.Header]">@fragment.Template(context)</MudTd>
+            }
+            @if (OnView.HasDelegate || OnDelete.HasDelegate)
+            {
+                <MudTd DataLabel="@Loc["Acciones"]">
+                    @if (OnView.HasDelegate)
+                    {
+                        <MudIconButton Icon="@Icons.Material.Filled.Edit"
+                                       Variant="Variant.Filled"
+                                       Color="Color.Success"
+                                       Size="Size.Small"
+                                       @onclick="() => OnView.InvokeAsync(context)"
+                                       style="margin-right: 8px;" />
+                    }
+                    @if (OnDelete.HasDelegate)
+                    {
+                        <MudIconButton Icon="@Icons.Material.Filled.Delete"
+                                       Variant="Variant.Filled"
+                                       Color="Color.Error"
+                                       Size="Size.Small"
+                                       @onclick="() => OnDelete.InvokeAsync(context)" />
+                    }
+                </MudTd>
+            }
+        </RowTemplate>
+
+        <PagerContent>
+            <MudTablePager PageSizeOptions="DataTableConst.PAGE_SIZE_OPTIONS" />
+        </PagerContent>
+    </MudTable>
+
+    @if (TableContent != null)
+    {
+        @TableContent
+    }
+</CascadingValue>
+
+@code {
+    [Parameter] public SwitchParameters Switches { get; set; }
+    // [Parameter] public Func<TableState, CancellationToken, Task<TableData<T>>> ServerData { get; set; }
+    [Parameter] public EventCallback<T> OnView { get; set; }
+    [Parameter] public EventCallback<T> OnDelete { get; set; }
+    [Parameter] public string UrlApi { get; set; }
+    [Parameter] public TFilter Filters { get; set; }
+
+    [Parameter] public RenderFragment? TableContent { get; set; }
+
+    [Inject] public IStringLocalizer<TuApp.Resources.Lib.DataTable> Loc { get; set; }
+
+    internal List<string> Headers { get; set; } = new();
+    internal List<DataField<T>> RowCells { get; set; } = new();
+
+    private TableState tableState;
+
+    MudTable<T> table;
+
+    private bool _ProcessingExportExcel;
+    private string urlWithParams = "";
+
+    protected async override void OnAfterRender(bool firstRender)
+    {
+        if (firstRender)
+            await Js.InvokeVoidAsync("loadJs", "js/BlazorDownloadFile.js");
+    }
+
+ 
+
+    public void RegisterColumn(string header, RenderFragment<T> template)
+    {
+        Headers.Add(header);
+        RowCells.Add(new DataField<T> { Header = header, Template = template });
+    }
+
+    public class DataField<TItem>
+    {
+        public string Header { get; set; }
+        public RenderFragment<TItem> Template { get; set; }
+    }
+
+
+    public void ReloadServer()
+    {
+        table?.ReloadServerData();
+    }
+
+    public async Task<TableData<T>> LoadData(TableState state, CancellationToken token)
+    {
+        var urlParamsSaved = GetURLFilterForExcel();
+        UpdateFilters();
+
+        var result = await this.HttpClient.GetPages<T, TFilter>(UrlApi, Filters);
+
+        if (result.Success)
+        {
+            this.urlWithParams = urlParamsSaved;
+            return new TableData<T>() { Items = result.PayLoad, TotalItems = result.TotalItems };
+        }
+        else
+        {
+            return new TableData<T>() { TotalItems = 0 };
+        }
+    }
+
+    // private async Task CreateExcel()
+    // {
+    //     var excel = new ExcelHelper(localizer);
+    //     var result = await this.HttpClient.GetPages<T, TFilter>(UrlApi, Filters);
+
+    //     var bytesFile = excel.CreateExcel(result.PayLoad);
+
+    //     await Js.InvokeVoidAsync("BlazorDownloadFile", "Orders.xlsx", "application/octet-stream", bytesFile);
+    // }
+
+    private async Task CreateExcel()
+    {
+        var excel = new ExcelHelper(localizer);
+        var result = await this.HttpClient.GetPages<T, TFilter>(UrlApi, Filters);
+
+        var bytesFile = excel.CreateExcel(result.PayLoad);
+        var base64 = Convert.ToBase64String(bytesFile);
+
+        try
+        {
+            await Js.InvokeVoidAsync("BlazorDownloadFileBase64", "Orders.xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", base64);
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"ERROR al invocar JS: {ex.Message}");
+        }
+
+        //await Js.InvokeVoidAsync("BlazorDownloadFileBase64", "Orders.xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", base64);
+    }
+
+
+
+    private void UpdateFilters()
+    {
+        if (this.tableState == null)
+            return;
+
+        this.Filters.Page = this.tableState.Page + 1;
+        this.Filters.PageSize = this.tableState.PageSize;
+
+    }
+
+    private string GetURLFilterForExcel()
+    {
+        this.Filters.Page = 1;
+        this.Filters.PageSize = 100000000;
+
+        return this.HttpClient.GetURLGenerate(UrlApi, Filters);
+    }
+
+    SettingExcel GetSettingExcel()
+    {
+        var settingHeaders = new SettingStyles(System.Drawing.Color.FromArgb(62, 102, 108), true, 12);
+        var settingOrders = new SettingStyles(System.Drawing.Color.FromArgb(134, 210, 219), false, 12);
+        var settingSubOrders = new SettingStyles(System.Drawing.Color.FromArgb(188, 222, 226), false, 11);
+
+        return new SettingExcel()
+        {
+            Headers = settingHeaders,
+            Values = settingOrders,
+            SubValues = settingSubOrders
+        };
+    }
+}

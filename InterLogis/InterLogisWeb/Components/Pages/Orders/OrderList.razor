@@ -1,0 +1,189 @@
+﻿@page "/orders"
+@using InterLogis.Contants.Tables
+@using InterLogis.Domain.Services.OrderService.DTO
+@using InterLogis.Domain.Services.RestAPI
+@using InterLogis.Components.Libs;
+@using InterLogis.Interfaces.Helpers
+@using InterLogis.Domain.Helpers.Extensions;
+@using InterLogis.Models.Components.Libs
+@using Microsoft.AspNetCore.WebUtilities
+@using InterLogis.Components.Libs.DataTable;
+@using Microsoft.Extensions.Localization
+@inject IHttpClientResultDTO HttpClient;
+@inject IStringLocalizer<TuApp.Resources.Lib.DataTable> Loc
+
+<MudPaper Class="pa-4">
+
+    @if (this.orderView == null)
+    {
+        <IntervexDataTable SwitchParameter="parameters">
+            <FilterRender>
+
+                <MudForm @ref="form">
+                    <MudGrid>
+                        <MudItem xs="12" sm="6" md="12">
+                            <MudGrid>
+                                <MudItem xs="12" sm="6" md="4">
+                                    <MudDatePicker Label="Fecha desde" Variant="Variant.Outlined" @bind-Date="filters.DateMin" Required="true" RequiredError="Campo Obligatorio" />
+                                </MudItem>
+                                <MudItem xs="12" sm="6" md="4">
+                                    <MudDatePicker Label="Fecha hasta" Variant="Variant.Outlined" @bind-Date="filters.DateMax" Required="true" RequiredError="Campo Obligatorio" />
+                                </MudItem>
+                                <MudItem xs="12" sm="6" md="2">
+                                    <MudTextField Label="Precio mínimo" Variant="Variant.Outlined" @bind-Value="filters.PriceMin" />
+                                </MudItem>
+                                <MudItem xs="12" sm="6" md="2">
+                                    <MudTextField Label="Precio máximo" Variant="Variant.Outlined" @bind-Value="filters.PriceMax" />
+                                </MudItem>
+
+                            </MudGrid>
+                        </MudItem>
+
+                        <MudItem xs="12" sm="6" md="2">
+                            <MudTextField Label="Número pedido" Variant="Variant.Outlined" @bind-Value="filters.Number" />
+                        </MudItem>
+
+
+                        <MudItem xs="12" sm="6" md="2">
+                            <MudTextField Label="Cliente" Variant="Variant.Outlined" @bind-Value="filters.Customer" />
+                        </MudItem>
+                        <MudItem xs="12" sm="6" md="2">
+                            <MudTextField Label="Vendedor" Variant="Variant.Outlined" @bind-Value="filters.Seller" />
+                        </MudItem>
+
+                        <MudItem xs="12" sm="6" md="2">
+                            <IntervexAutocomplete T="OrderTypeDTO" Label="Tipo de Pedido" Items="ordersType" @bind-Value="filters.OrderTypeId" />
+                        </MudItem>
+
+                        <MudItem xs="12" sm="6" md="2">
+                            <IntervexAutocomplete T="OrderStatusDTO" Label="Estado" Items="orderStatus" @bind-Value="filters.OrderStatusId" />
+                        </MudItem>
+
+                        <MudItem xs="12" sm="6" md="2">
+                            <div class="d-flex" style="height: 100%; align-items: flex-end;">
+                                <MudButton OnClick="Search"
+                                           Color="Color.Primary"
+                                           Variant="Variant.Filled"
+                                           Size="Size.Medium"
+                                           Style="width: 100%; height: 56px;">
+                                    Buscar
+                                </MudButton>
+                            </div>
+                        </MudItem>
+
+
+                    </MudGrid>
+                </MudForm>
+
+            </FilterRender>
+
+
+            <TableContent>
+                <IntervexGenericTable T="OrderGridDTO"
+                                      TFilter="RequestFilterOrderDTO"
+                                      Filters="filters"
+                                      Switches="parameters"
+                                      OnView="View"
+                                      OnDelete="Delete"
+                                      UrlApi="Order/Grid"
+                                      @ref="table">
+                    <TableContent>
+                        <DataField T="OrderGridDTO" TFilter="RequestFilterOrderDTO" Header="Número">@context.Number</DataField>
+                        <DataField T="OrderGridDTO" TFilter="RequestFilterOrderDTO" Header="Tipo">@context.Type</DataField>
+                        <DataField T="OrderGridDTO" TFilter="RequestFilterOrderDTO" Header="Fecha">@context.DateTime.ToString("dd/MM/yyyy")</DataField>
+                        <DataField T="OrderGridDTO" TFilter="RequestFilterOrderDTO" Header="Cliente">@context.Customer</DataField>
+                        <DataField T="OrderGridDTO" TFilter="RequestFilterOrderDTO" Header="Vendedor">@context.Seller</DataField>
+                        <DataField T="OrderGridDTO" TFilter="RequestFilterOrderDTO" Header="Precio">@context.Price</DataField>
+                        <DataField T="OrderGridDTO" TFilter="RequestFilterOrderDTO" Header="Moneda">@context.Currency</DataField>
+                        <DataField T="OrderGridDTO" TFilter="RequestFilterOrderDTO" Header="Estado">@context.Status</DataField>
+                    </TableContent>
+                </IntervexGenericTable>
+            </TableContent>
+
+        </IntervexDataTable>
+    }
+    else
+    {
+        <OrderView Order="this.orderView" OnBack="Back" />
+    }
+
+
+
+
+</MudPaper>
+@code {
+    private MudForm form;
+    private OrderDTO orderView = null;
+    private RequestFilterOrderDTO filters = new RequestFilterOrderDTO();
+    private List<OrderGridDTO> orders = new();
+    private List<OrderTypeDTO> ordersType = new List<OrderTypeDTO>();
+    private List<OrderStatusDTO> orderStatus = new List<OrderStatusDTO>();
+    private SwitchParameters parameters = new SwitchParameters();
+    private IntervexGenericTable<OrderGridDTO, RequestFilterOrderDTO> table;
+    private bool _ProcessingExportExcel;
+    // protected override Task OnInitializedAsync()
+    // {
+    //     filters.DateMin = DateTime.Now.AddDays(-7);
+    //     filters.DateMax = DateTime.Now;
+
+    //     Task.Run(async () =>
+    // {
+    //     this.ordersType.SetList<OrderTypeDTO>(await HttpClient.GetList<OrderTypeDTO>("Order/Types"));
+    //     this.orderStatus.SetList<OrderStatusDTO>(await HttpClient.GetList<OrderStatusDTO>("Order/Status"));
+    //     StateHasChanged();
+    // });
+
+    //     return base.OnInitializedAsync();
+    // }
+
+    protected override Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            filters.DateMin = DateTime.Now.AddDays(-7);
+            filters.DateMax = DateTime.Now;
+
+            Task.Run(async () =>
+        {
+            this.ordersType.SetList<OrderTypeDTO>(await HttpClient.GetList<OrderTypeDTO>("Order/Types"));
+            this.orderStatus.SetList<OrderStatusDTO>(await HttpClient.GetList<OrderStatusDTO>("Order/Status"));
+            StateHasChanged();
+        });
+        }
+        return base.OnAfterRenderAsync(firstRender);
+    }
+
+
+
+    private async Task Search()
+    {
+        await form.Validate();
+
+        table.ReloadServer();
+    }
+
+
+
+    public async Task View(OrderGridDTO order)
+    {
+        this.orderView = await HttpClient.Get<OrderDTO>($"Order/{order.Id}");
+    }
+
+    public async Task Delete(OrderGridDTO order)
+    {
+
+    }
+
+    private async Task Back()
+    {
+        this.orderView = null;
+    }
+
+
+    private void CreateExcel()
+    {
+        
+    }
+
+
+}

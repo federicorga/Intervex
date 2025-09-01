@@ -1,0 +1,62 @@
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.deps.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.csproj.AssemblyReference.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.AssemblyInfoInputs.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.AssemblyInfo.cs
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.csproj.CoreCompileInputs.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseServ.D67E3979.Up2Date
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\refint\BaseService.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\ref\BaseService.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.deps.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.csproj.AssemblyReference.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.AssemblyInfoInputs.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.AssemblyInfo.cs
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.csproj.CoreCompileInputs.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseServ.D67E3979.Up2Date
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\refint\BaseService.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\ref\BaseService.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.deps.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.csproj.AssemblyReference.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.AssemblyInfoInputs.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.AssemblyInfo.cs
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.csproj.CoreCompileInputs.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.sourcelink.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseServ.D67E3979.Up2Date
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\refint\BaseService.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\ref\BaseService.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.deps.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\BaseService.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.csproj.AssemblyReference.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.AssemblyInfoInputs.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.AssemblyInfo.cs
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.csproj.CoreCompileInputs.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.sourcelink.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseServ.D67E3979.Up2Date
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\refint\BaseService.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\BaseService.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\BaseService\obj\Debug\net9.0\ref\BaseService.dll

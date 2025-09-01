@@ -1,0 +1,418 @@
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\appsettings.Development.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\appsettings.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.staticwebassets.endpoints.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.exe
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.deps.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.runtimeconfig.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.IOC.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderService.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.IOC.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderService.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.csproj.AssemblyReference.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.AssemblyInfoInputs.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.AssemblyInfo.cs
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.csproj.CoreCompileInputs.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.MvcApplicationPartsAssemblyInfo.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\scopedcss\bundle\WebAPI.InterLogis.styles.css
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.development.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.I.F3CF774F.Up2Date
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\refint\WebAPI.InterLogis.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.genruntimeconfig.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\ref\WebAPI.InterLogis.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.MvcApplicationPartsAssemblyInfo.cs
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Azure.Core.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Azure.Identity.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.ClientModel.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderRepository.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderRepository.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\BaseService.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\BaseService.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ClosedXML.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ClosedXML.Parser.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\DocumentFormat.OpenXml.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\DocumentFormat.OpenXml.Framework.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ExcelNumberFormat.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\FastMember.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\RBush.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\SixLabors.Fonts.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.IO.Packaging.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductRepository.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductRepository.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductService.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductService.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\appsettings.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.staticwebassets.endpoints.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.exe
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.deps.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.runtimeconfig.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ClosedXML.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ClosedXML.Parser.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\DocumentFormat.OpenXml.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ExcelNumberFormat.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\FastMember.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\RBush.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\SixLabors.Fonts.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.IO.Packaging.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\BaseService.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.IOC.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderRepository.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderService.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductRepository.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductService.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.IOC.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\BaseService.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderRepository.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderService.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductRepository.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductService.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.csproj.AssemblyReference.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.AssemblyInfoInputs.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.AssemblyInfo.cs
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.csproj.CoreCompileInputs.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\scopedcss\bundle\WebAPI.InterLogis.styles.css
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.I.F3CF774F.Up2Date
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\refint\WebAPI.InterLogis.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.genruntimeconfig.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\ref\WebAPI.InterLogis.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.csproj.AssemblyReference.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.AssemblyInfoInputs.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.AssemblyInfo.cs
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.csproj.CoreCompileInputs.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.sourcelink.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\refint\WebAPI.InterLogis.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\appsettings.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.staticwebassets.endpoints.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.exe
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.deps.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.runtimeconfig.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ClosedXML.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ClosedXML.Parser.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\DocumentFormat.OpenXml.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ExcelNumberFormat.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\FastMember.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\RBush.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\SixLabors.Fonts.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.IO.Packaging.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\BaseService.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.IOC.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderRepository.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderService.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductRepository.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductService.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.IOC.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\BaseService.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderRepository.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderService.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductRepository.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductService.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\scopedcss\bundle\WebAPI.InterLogis.styles.css
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.I.F3CF774F.Up2Date
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.genruntimeconfig.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\ref\WebAPI.InterLogis.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\appsettings.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.staticwebassets.endpoints.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.exe
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.deps.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.runtimeconfig.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\WebAPI.InterLogis.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ClosedXML.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ClosedXML.Parser.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\DocumentFormat.OpenXml.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\ExcelNumberFormat.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\FastMember.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\RBush.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\SixLabors.Fonts.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.IO.Packaging.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\BaseService.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.IOC.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderRepository.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderService.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductRepository.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductService.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.IOC.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\BaseService.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderRepository.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.OrderService.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductRepository.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\bin\Debug\net9.0\InterLogis.ProductService.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.csproj.AssemblyReference.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.AssemblyInfoInputs.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.AssemblyInfo.cs
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.csproj.CoreCompileInputs.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.sourcelink.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\scopedcss\bundle\WebAPI.InterLogis.styles.css
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.I.F3CF774F.Up2Date
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\refint\WebAPI.InterLogis.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\WebAPI.InterLogis.genruntimeconfig.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\WebAPI.InterLogis\obj\Debug\net9.0\ref\WebAPI.InterLogis.dll

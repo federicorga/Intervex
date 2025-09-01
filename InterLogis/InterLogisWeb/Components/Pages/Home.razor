@@ -1,0 +1,113 @@
+﻿@page "/"
+
+<MudGrid Spacing="3">
+    <MudItem xs="12" md="6">
+        <MudCard Class="pa-4">
+            <MudText Typo="Typo.h6" Class="mb-2">Facturación Tipo Producto</MudText>
+            <MudChart ChartType="ChartType.Line"
+                      ChartSeries="@Series"
+                      XAxisLabels="@XAxisLabels"
+                      Width="100%"
+                      Height="350"
+                      ChartOptions="options" />
+            <MudStack Row Class="mt-2" Spacing="2">
+              @*   <MudButton OnClick="RandomizeData" Variant="Variant.Filled" Color="Color.Primary">Randomizar datos</MudButton> *@
+                <MudMenu Label="Interpolación" Variant="Variant.Outlined" Dense="true">
+                    <MudMenuItem OnClick="@(() => OnClickMenu(InterpolationOption.Straight))">Línea recta</MudMenuItem>
+                    <MudMenuItem OnClick="@(() => OnClickMenu(InterpolationOption.NaturalSpline))">Curva natural</MudMenuItem>
+                    <MudMenuItem OnClick="@(() => OnClickMenu(InterpolationOption.EndSlope))">Pendiente final</MudMenuItem>
+                    <MudMenuItem OnClick="@(() => OnClickMenu(InterpolationOption.Periodic))">Periódico</MudMenuItem>
+                </MudMenu>
+                <MudCheckBox T="bool"
+                             Label="Mostrar puntos"
+                             Value="@showMarkers"
+                             ValueChanged="v => ToggleDataMarkers(v)" />
+            </MudStack>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" md="6">
+        <MudCard Class="pa-4">
+            <MudText Typo="Typo.h6" Class="mb-2">Top Vendedores Junio</MudText>
+            <MudChart ChartType="ChartType.StackedBar"
+                      ChartSeries="@_series"
+                      XAxisLabels="@_xAxisLabels"
+                      Width="100%"
+                      Height="350"
+                      AxisChartOptions="_axisChartOptions"
+                      LegendPosition="Position.Right"
+                      @bind-SelectedIndex="_selectedIndex" />
+
+            <MudText Typo="Typo.body2" Class="mt-2">
+                Seleccionado: @(_selectedIndex < 0 ? "Ninguno" : _series[_selectedIndex].Name)
+            </MudText>
+        </MudCard>
+    </MudItem>
+</MudGrid>
+
+@code {
+
+    private int _selectedIndex = -1;
+
+    private AxisChartOptions _axisChartOptions = new()
+    {
+        StackedBarWidthRatio = 0.5,
+        XAxisLabelRotation = 0,
+        MatchBoundsToSize = true
+    };
+
+    private List<ChartSeries> _series = new()
+    {
+        new ChartSeries() { Name = "Ventas Online", Data = new double[] { 10, 15, 18, 22 } },
+        new ChartSeries() { Name = "Ventas Presenciales", Data = new double[] { 12, 10, 22, 24 } },
+    };
+
+    private string[] _xAxisLabels = { "Carlos", "Mariana", "Jorge", "Silvia" };
+
+    private ChartOptions options = new()
+    {
+        InterpolationOption = InterpolationOption.NaturalSpline,
+        YAxisFormat = "c2"
+    };
+
+    private bool showMarkers = true;
+
+    public List<ChartSeries> Series = new()
+    {
+        new ChartSeries() { Name = "Video y entretenimiento", Data = new double[] { 10000, 12000, 9000, 13000, 14000, 11000, 15000, 17000, 16000 }, ShowDataMarkers = true },
+        new ChartSeries() { Name = "Videojuegos", Data = new double[] { 5000, 7000, 6000, 8000, 9000, 8500, 10000, 12000, 11000 }, ShowDataMarkers = true },
+        new ChartSeries() { Name = "Vestimenta", Data = new double[] { 4000, 5000, 6000, 7000, 9000, 8500, 8000, 7000, 9000 }, ShowDataMarkers = true },
+    };
+
+    public string[] XAxisLabels = { "Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep" };
+
+    private Random random = new();
+
+    public void RandomizeData()
+    {
+        foreach (var series in Series)
+        {
+            for (int i = 0; i < series.Data.Length; i++)
+            {
+                series.Data[i] = Math.Round(random.NextDouble() * 20000 + 3000, 0);
+            }
+        }
+
+        StateHasChanged();
+    }
+
+    void OnClickMenu(InterpolationOption interpolationOption)
+    {
+        options.InterpolationOption = interpolationOption;
+        StateHasChanged();
+    }
+
+    void ToggleDataMarkers(bool value)
+    {
+        showMarkers = value;
+        foreach (var series in Series)
+            series.ShowDataMarkers = value;
+
+        StateHasChanged();
+    }
+}

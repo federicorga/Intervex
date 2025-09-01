@@ -1,0 +1,38 @@
+﻿@if (IgnoreStyles)
+{
+    @FilterRender
+
+    <div class="oms-controls-table-switchs">
+        <div class="switchs-table">
+            @SwitchsRender
+        </div>
+    </div>
+
+}
+else
+{
+    <div class="controls-table">
+        <div class="search-table">
+            @FilterRender
+        </div>
+
+        <div class="switchs-table">
+            @SwitchsRender
+        </div>
+
+    </div>
+}
+
+
+
+
+@code {
+    [Parameter]
+    public bool IgnoreStyles { get; set; }
+
+    [Parameter]
+    public RenderFragment FilterRender { get; set; }
+
+    [Parameter]
+    public RenderFragment SwitchsRender { get; set; }
+}

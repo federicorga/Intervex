@@ -1,0 +1,72 @@
+﻿@using InterLogis.Models.Components.Libs
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<TuApp.Resources.Lib.DataTable> Loc
+
+<IntervexControlTable IgnoreStyles="IgnoreStyles">
+    <FilterRender>
+        @if (FilterRender == null)
+        {
+            <MudTextField T="string"
+                      OnDebounceIntervalElapsed="@OnDebounceIntervalElapsed"
+                      DebounceInterval="500"
+                      Placeholder="@Loc["Buscar"]"
+                      Adornment="Adornment.Start"
+                      AdornmentIcon="@Icons.Material.Filled.Search"
+                      IconSize="Size.Medium"
+                      Class="mt-0"
+                      Variant="Variant.Outlined"></MudTextField>
+
+        }
+        else
+        {
+            @FilterRender
+        }
+    </FilterRender>
+<SwitchsRender>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding-top:0.5rem; padding-bottom:0.5rem;">
+        <MudSwitch Color="Color.Success" UncheckedColor="Color.Error" @bind-Value="@SwitchParameter.Hover">
+            @Loc["Sombrear con el mouse"]
+        </MudSwitch>
+        <MudSwitch Color="Color.Success" UncheckedColor="Color.Error" @bind-Value="@SwitchParameter.Dense">
+            @Loc["Reducir alto fila"]
+        </MudSwitch>
+        <MudSwitch Color="Color.Success" UncheckedColor="Color.Error" @bind-Value="@SwitchParameter.Striped">
+            @Loc["Intercalar color filas"]
+        </MudSwitch>
+        <MudSwitch Color="Color.Success" UncheckedColor="Color.Error" @bind-Value="@SwitchParameter.Bordered">
+            @Loc["Mostrar bordes"]
+        </MudSwitch>
+
+        @if (AditionalSwitchRender != null)
+        {
+            <div style="margin-left: auto;">@AditionalSwitchRender</div>
+        }
+    </div>
+</SwitchsRender>
+
+</IntervexControlTable>
+
+@TableContent
+
+@code {
+    [Parameter]
+    public SwitchParameters SwitchParameter { get; set; }
+
+    [Parameter]
+    public bool IgnoreStyles { get; set; }
+
+    [Parameter]
+    public EventCallback<string> OnDebounceIntervalElapsed { get; set; }
+
+    [Parameter]
+    public RenderFragment TableContent { get; set; }
+
+    [Parameter]
+    public RenderFragment FilterRender { get; set; }
+
+    [Parameter]
+    public RenderFragment? AditionalSwitchRender { get; set; }
+
+
+
+}

@@ -1,0 +1,14 @@
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Release\net9.0\InterLogis.Domain.deps.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Release\net9.0\InterLogis.Domain.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Release\net9.0\InterLogis.Domain.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\InterLogis.Domain.csproj.AssemblyReference.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\InterLogis.Domain.Resources.ExcelHelper.resources
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\InterLogis.Domain.csproj.GenerateResource.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\InterLogis.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\InterLogis.Domain.AssemblyInfoInputs.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\InterLogis.Domain.AssemblyInfo.cs
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\InterLogis.Domain.csproj.CoreCompileInputs.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\InterLogis.Domain.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\refint\InterLogis.Domain.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\InterLogis.Domain.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Release\net9.0\ref\InterLogis.Domain.dll

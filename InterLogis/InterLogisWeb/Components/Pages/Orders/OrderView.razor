@@ -1,0 +1,105 @@
+﻿@using InterLogis.Domain.Services.OrderService.DTO
+@using MudBlazor
+@using System.Globalization
+
+@inherits LayoutComponentBase
+
+<style>
+    .gray-background {
+        background-color: rgb(39 39 57);
+        border-radius: 12px;
+        padding: 1rem;
+        margin: 0.5rem;
+        box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    }
+</style>
+
+<MudPaper Class="pa-6 rounded-xl shadow-lg">
+    <MudText Typo="Typo.h5" Class="mb-4 text-primary">📦 Detalle del Pedido # @Order.Number</MudText>
+
+    <MudGrid>
+        <MudItem xs="12" sm="6">
+            <MudCard Class="mb-4 gray-background">
+                <MudCardContent>
+                    <MudText Typo="Typo.h6" Class="mb-2">🧾 Información General</MudText>
+                    <MudList T="OrderDTO" Dense="true">
+                        <MudListItem><b>Número:</b> @Order.Number</MudListItem>
+                        <MudListItem><b>Tipo:</b> @Order.OrderTypeId</MudListItem>
+                        <MudListItem><b>Estado:</b> @Order.OrderStatusId</MudListItem>
+                        <MudListItem><b>Fecha:</b> @Order.Date.ToString("dd/MM/yyyy")</MudListItem>
+                        <MudListItem><b>Precio:</b> @Order.Products.Sum(p => p.PriceUnit)</MudListItem>
+                        <MudListItem><b>Moneda:</b> @Order.CurrencyCode</MudListItem>
+                    </MudList>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12" sm="6">
+            <MudCard Class="mb-4 gray-background">
+                <MudCardContent>
+                    <MudText Typo="Typo.h6" Class="mb-2">👤 Cliente</MudText>
+                    <MudList T="OrderDTO" Dense="true">
+                        <MudListItem><b>Nombre:</b> @Order.Customer.Name @Order.Customer.LastName</MudListItem>
+                        <MudListItem><b>Código:</b> @Order.Customer.Code</MudListItem>
+                        <MudListItem><b>Documento:</b> @Order.Customer.DocumentDTO.Type @Order.Customer.DocumentDTO.Document</MudListItem>
+                        <MudListItem><b>Nacimiento:</b> @Order.Customer.BirthDate.ToString("dd/MM/yyyy")</MudListItem>
+                        <MudListItem><b>Emails:</b> @string.Join(", ", Order.Customer.Emails)</MudListItem>
+                        <MudListItem><b>Teléfonos:</b> @string.Join(" / ", Order.Customer.Phones.Select(p => $"{p.Type}: {p.PhoneNumber}"))</MudListItem>
+                    </MudList>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12">
+            <MudCard Class="mb-4 gray-background">
+                <MudCardContent>
+                    <MudText Typo="Typo.h6" Class="mb-2" Style="padding-bottom:1rem">📦 Productos</MudText>
+                    <MudTable Items="Order.Products" Dense="true" Bordered="true" Hover="true" >
+                        <HeaderContent>
+                            <MudTh>SKU</MudTh>
+                            <MudTh>Cantidad</MudTh>
+                            <MudTh>Precio Unitario</MudTh>
+                        </HeaderContent>
+                        <RowTemplate>
+                            <MudTd>@context.SKU</MudTd>
+                            <MudTd>@context.Quantity</MudTd>
+                            <MudTd>@context.PriceUnit.ToString("C", CultureInfo.CurrentCulture)</MudTd>
+                        </RowTemplate>
+                    </MudTable>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+
+        <MudItem xs="12">
+            <MudCard Class="mb-4 gray-background">
+                <MudCardContent>
+                    <MudText Typo="Typo.h6" Class="mb-2" Style="padding-bottom:1rem">🏷️ Atributos</MudText>
+                    <MudTable Items="Order.Attributes" Dense="true" Bordered="true" Hover="true">
+                        <HeaderContent>
+                            <MudTh>Nombre</MudTh>
+                            <MudTh>Código</MudTh>
+                            <MudTh>Descripción</MudTh>
+                        </HeaderContent>
+                        <RowTemplate>
+                            <MudTd>@context.AttributeName</MudTd>
+                            <MudTd>@context.Code</MudTd>
+                            <MudTd>@context.Description</MudTd>
+                        </RowTemplate>
+                    </MudTable>
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+    </MudGrid>
+
+    <MudDivider Class="my-4" />
+    <MudButton Color="Color.Primary" Variant="Variant.Filled" StartIcon="@Icons.Material.Filled.ArrowBack" OnClick="@OnBack">
+        Volver
+    </MudButton>
+</MudPaper>
+
+@code {
+        [Parameter] public OrderDTO Order { get; set; }
+        [Parameter] public EventCallback OnBack { get; set; }
+
+
+}

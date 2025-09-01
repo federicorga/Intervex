@@ -1,0 +1,19 @@
+﻿<MudSwitch @bind-Value="@Hover" Color="Color.Primary">Sombrear con el mouse</MudSwitch>
+<MudSwitch @bind-Value="@Dense" Color="Color.Primary">Reducir alto fila</MudSwitch>
+<MudSwitch @bind-Value="@Striped" Color="Color.Primary">Intercalar color filas</MudSwitch>
+<MudSwitch @bind-Value="@Bordered" Color="Color.Primary">Mostrar bordes</MudSwitch>
+
+@code {
+    [Parameter]
+    public bool Hover { get; set; }
+
+    [Parameter]
+    public bool Dense{ get; set; }
+
+    [Parameter]
+    public bool Striped { get; set; }
+
+    [Parameter]
+    public bool Bordered { get; set; }
+}
+

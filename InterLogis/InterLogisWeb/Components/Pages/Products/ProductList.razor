@@ -1,0 +1,142 @@
+﻿@page "/products"
+@using InterLogis.Components.Pages.Orders
+@using InterLogis.Contants.Tables
+@using InterLogis.Domain.Services.ProductService
+@using InterLogis.Domain.Services.RestAPI
+@using InterLogis.Components.Libs;
+@using InterLogis.Interfaces.Helpers
+@using InterLogis.Domain.Helpers.Extensions;
+@using InterLogis.Models.Components.Libs
+@using Microsoft.AspNetCore.WebUtilities
+@using InterLogis.Components.Libs.DataTable;
+@using Microsoft.Extensions.Localization
+@inject IHttpClientResultDTO HttpClient;
+@inject IStringLocalizer<TuApp.Resources.Lib.DataTable> Loc
+
+<MudPaper Class="pa-4">
+
+     @if (isAddingProduct) { <!-- Comprobamos si estamos en modo agregar producto -->
+     
+    <h3>Agregar Producto</h3>
+
+        <!-- Formulario simple para agregar producto -->
+      
+        <MudTextField T="string" Label="Descripción" @bind-Value="newProduct.Description" />
+        <MudNumericField T="string" Label="Precio" @bind-Value="newProduct.Price" />
+        <MudTextField T="string" Label="Categoría" @bind-Value="newProduct.Category" />
+
+        <!-- Botones para guardar o volver -->
+        <MudButton Variant="Variant.Filled" Color="Color.Success" >Guardar</MudButton>
+        <MudButton Variant="Variant.Filled" Color="Color.Primary" OnClick="BackToProductList">Volver a la lista de productos</MudButton>
+
+      
+    }
+    else if (this.productView == null)
+    {
+        <IntervexDataTable SwitchParameter="parameters" >
+@*             <FilterRender>
+
+
+            </FilterRender> *@
+
+
+            <TableContent>
+                <MudButton Variant="Variant.Filled" StartIcon="@Icons.Material.Filled.Add" Color="Color.Success" OnClick="() => isAddingProduct = true">
+
+  @Loc["Agregar Producto"]
+</MudButton>
+
+                <IntervexGenericTable T="ProductGridDTO"
+                                      TFilter="PagedFiltersDTO"
+                                      Filters="filters"
+                                      Switches="parameters"
+                                      OnView="View"
+                                      OnDelete="Delete"
+                                      UrlApi="Product/Grid"
+                                      @ref="table">
+                    <TableContent>
+                        <DataField T="ProductGridDTO" TFilter="PagedFiltersDTO" Header="SKU">@context.SKU</DataField>
+                        <DataField T="ProductGridDTO" TFilter="PagedFiltersDTO" Header="Descripción">@context.Description</DataField>
+                        <DataField T="ProductGridDTO" TFilter="PagedFiltersDTO" Header="Categoria">@context.Category</DataField>
+                        <DataField T="ProductGridDTO" TFilter="PagedFiltersDTO" Header="Precio">@context.Price</DataField>
+                        <DataField T="ProductGridDTO" TFilter="PagedFiltersDTO" Header="Moneda">@context.Currency</DataField>
+                    </TableContent>
+                </IntervexGenericTable>
+            </TableContent>
+      
+        </IntervexDataTable>
+        
+    }
+    else
+    {
+        <ProductView product="this.productView" OnBack="Back" ></ProductView>
+    }
+
+
+
+
+</MudPaper>
+@code {
+    private MudForm form;
+    private ProductDTO productView = null;
+    private bool isAddingProduct = false; // Estado que indica si estamos agregando un producto
+    private ProductDTO newProduct = new ProductDTO();
+    private PagedFiltersDTO filters = new PagedFiltersDTO();
+    private List<ProductGridDTO> products = new();
+    private SwitchParameters parameters = new SwitchParameters();
+    private IntervexGenericTable<ProductGridDTO, PagedFiltersDTO> table;
+    private bool _ProcessingExportExcel;
+
+
+    protected override Task OnAfterRenderAsync(bool firstRender)
+    {
+        return base.OnAfterRenderAsync(firstRender);
+    }
+
+    private async Task Search()
+    {
+        await form.Validate();
+
+        table.ReloadServer();
+    }
+
+    public async Task View(ProductGridDTO product)
+    {
+      
+        this.productView = await HttpClient.Get<ProductDTO>($"Product/{product.Id}");
+    }
+    
+    // Función para regresar a la lista de productos
+    private void BackToProductList()
+    {
+        isAddingProduct = false; // Regresamos al estado de vista de lista de productos
+    }
+    
+
+    public async Task Delete(ProductGridDTO product)
+    {
+     
+
+        this.productView = await Delete<ProductDTO>($"Product/{product.Id}");
+
+     
+    }
+
+
+    private async Task Back()
+    {
+        this.productView = null;
+    }
+
+
+    private void CreateExcel()
+    {
+        
+    }
+
+
+  
+
+
+
+}

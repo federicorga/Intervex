@@ -1,0 +1,59 @@
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.deps.json
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.AssemblyInfoInputs.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.AssemblyInfo.cs
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.CoreCompileInputs.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\refint\InterLogis.Domain.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.pdb
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\ref\InterLogis.Domain.dll
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.AssemblyReference.cache
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.Resources.ExcelHelper.resources
+C:\Desarrollo\DevOffices\Intervex\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.GenerateResource.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\refint\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.deps.json
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.AssemblyReference.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.Resources.ExcelHelper.resources
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.GenerateResource.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.AssemblyInfoInputs.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.AssemblyInfo.cs
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.CoreCompileInputs.cache
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\ref\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\Proyecto INTERVEX\InterLogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.sourcelink.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.AssemblyReference.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.Resources.ExcelHelper.resources
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.GenerateResource.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.AssemblyInfoInputs.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.AssemblyInfo.cs
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.sourcelink.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\refint\InterLogis.Domain.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.deps.json
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\Altair\Desktop\PROGRAMACION\Proyectos\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\ref\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.deps.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\bin\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.AssemblyReference.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.Resources.ExcelHelper.resources
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.GenerateResource.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.AssemblyInfoInputs.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.AssemblyInfo.cs
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.csproj.CoreCompileInputs.cache
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.sourcelink.json
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\refint\InterLogis.Domain.dll
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\InterLogis.Domain.pdb
+C:\Users\fgarea\Desktop\develop\Proyecto INTERVEX\interlogis\InterLogis\WebAPI.InterLogis\InterLogis.Domain\obj\Debug\net9.0\ref\InterLogis.Domain.dll

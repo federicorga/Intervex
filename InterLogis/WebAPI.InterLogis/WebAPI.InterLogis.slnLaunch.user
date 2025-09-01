@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "WebAPI.InterLogis\\WebAPI.InterLogis.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\InterLogisWeb\\InterLogis.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
